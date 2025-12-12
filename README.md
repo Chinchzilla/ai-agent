@@ -12,12 +12,24 @@ GEMINI_API_KEY=your_google_api_key
 - This is just a proof of concept. Use at your own risk.
 
 ***Extending the Project***
+<<<<<<< HEAD
 You've done all the required steps, but have some fun with it! (Carefully, though... be very cautious about giving an LLM access to your filesystem and Python interpreter.) See if you can get it to:
 
 - Fix harder and more complex bugs
 - Refactor sections of code
 - Add entirely new features
 
+=======
+
+You've done all the required steps, but have some fun with it! (Carefully, though... be very cautious about giving an LLM access to your filesystem and Python interpreter.) 
+
+See if you can get it to:
+
+- Fix harder and more complex bugs
+- Refactor sections of code
+- Add entirely new features
+
+>>>>>>> c78e1c8 (fix formatting of readme)
 You can also try:
 
 - Other LLM providers
